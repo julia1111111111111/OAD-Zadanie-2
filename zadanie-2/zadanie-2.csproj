@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Update="ranking_raw.txt" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
